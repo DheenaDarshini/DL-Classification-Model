@@ -38,11 +38,6 @@ Display the test accuracy, confusion matrix, and classification report.
 
 
 ## PROGRAM
-
-### Name: Jayagar.T
-
-### Register Number: 212224220042
-
 ```python
 import torch
 import torch.nn as nn
